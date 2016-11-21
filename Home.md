@@ -22,7 +22,7 @@ Script require one input file having two columns.
 #Author
 
 #Source Code
-https://github.com/cparsania/BinnedPlot/
+https://github.com/cparsania/GO_Matrix/
 
 #Citation
 
