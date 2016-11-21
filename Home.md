@@ -9,7 +9,8 @@ To overcome this, here I have found a simple but very powerful way to summarise 
 
 ## Input data
 Script require one input file having two columns. 
-1. First column contains non redundant GO
+
+1. First column contains non redundant GO.
 1. Second Column contains genes involved in in GO separated by ":"
 
 ## To Run This Script  
