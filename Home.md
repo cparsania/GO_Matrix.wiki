@@ -3,7 +3,7 @@ Welcome to the GO_Matrix wiki!
 
 # ABOUT 
  
-Gene ontology is quick and powerful way to summarise the biological significance of gene set of interest. Most of the gene ontology tools (david, bingo , GO slim mapper, go term finder etc.) gives quite large number of statistically significant GO terms which make biologist confused to get any meaningful conclusion out of it. 
+Gene ontology is quick and powerful way to summarise the biological significance for gene set of interest. Most of the gene ontology tools (david, bingo , GO slim mapper, go term finder etc.) gives quite large number of statistically significant GO terms which makes biologist confused to get any meaningful conclusion out of it. 
 
 To overcome this, here I have found a simple but very powerful way to summarise the large number of GO terms. Using this script one can easily summarise highly enriched GOs and conclude meaningful biology. 
 
