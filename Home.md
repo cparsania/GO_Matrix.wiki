@@ -1,6 +1,5 @@
 Welcome to the GO_Matrix wiki!
 
-Welcome to the BinnedPlot wiki!
 
 # ABOUT 
  
